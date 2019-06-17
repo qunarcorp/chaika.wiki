@@ -1,5 +1,6 @@
 v1.1.5更新
-* 修改 install 命令: 增加可以按平台进行批量下载; 需要在 package.json 中增加配置: [platform]_modules. 例:
+* 修改 install 命令, 增加可以按平台进行批量下载. 例: chaika install -p [wx,ali,bu....]
+* 需要在 package.json 中增加配置: [platform]_modules. 例:
 ```
 "modules": { 
   "qunar_common": "1.0.0" 
