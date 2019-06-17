@@ -1,3 +1,18 @@
+v1.1.5更新
+* 修改 install 命令: 增加可以按平台进行批量下载; 需要在 package.json 中增加配置: [platform]_modules. 例:
+```
+"modules": { 
+  "qunar_common": "1.0.0" 
+}, 
+"wx_modules": {
+  "qunar_bus": "2.0.0", 
+  "qunar_hotel": "2.0.0" 
+}, 
+"ali_modules": {
+  "qunar_bus": "1.0.0" 
+}
+```
+
 v1.0.2更新
 * 修复重复注入路由问题
 
